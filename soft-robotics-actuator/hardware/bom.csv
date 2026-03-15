@@ -1,0 +1,22 @@
+category,component,spec,qty,est_cost_inr,source
+Electronics,Arduino Uno R3,ATmega328P 14 digital I/O,1,500,Robocraze / Amazon
+Electronics,Solenoid Valve,12V DC 2-way NC 6mm barb,4,250 each,Robu.in / IndiaMART
+Electronics,ULN2003A Driver IC,7-channel Darlington array,1,50,Local / Robu.in
+Electronics,BMP280 Pressure Sensor,I2C 3.3V digital,2,350 each,Robocraze
+Electronics,12V 2A Power Supply,DC barrel jack,1,300,Amazon
+Electronics,LM7805 5V Regulator,TO-220 package,1,40,Local electronics
+Electronics,1N4007 Flyback Diode,1A 1000V (one per valve),4,5 each,Local electronics
+Electronics,HC-05 Bluetooth Module,Optional wireless control,1,250,Robu.in
+Electronics,Half-size Breadboard + Jumpers,Assorted wire kit,1 set,200,Any
+Pneumatics,Mini Air Compressor,0-30 PSI 2+ L/min,1,1200,Amazon / IndiaMART
+Pneumatics,Pressure Regulator with Gauge,0-15 PSI adjustable,1,450,IndiaMART
+Pneumatics,PU Tubing 6mm OD,ID 4mm 2m length,2,80 per metre,IndiaMART
+Pneumatics,Push-fit Fittings 6mm,Straight + elbow BSP,10,20 each,IndiaMART
+Pneumatics,Inline Check Valve,6mm barb both sides,1,100,IndiaMART
+Pneumatics,Pressure Relief Valve,25 PSI rated,1,150,IndiaMART
+Moulding,Ecoflex 00-30 Silicone,Part A+B 500g kit,1,2500,Smooth-On India / AliExpress
+Moulding,Silicone Thinner,Reduce viscosity 50ml,1,300,Smooth-On India
+Moulding,PLA Filament 1.75mm,For 3D printing moulds 200g,1,200,Any 3D printing store
+Moulding,Inextensible Nylon Fabric,Strain-limiting layer A4 sheet,1,50,Local fabric store
+Moulding,Silicone Adhesive,Bond layers tube,1,150,Hardware store
+Moulding,Mould Release Spray,Easy demoulding aerosol can,1,300,Hardware store
